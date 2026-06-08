@@ -1,0 +1,6 @@
+name: python-study
+channels:
+  - conda-forge
+dependencies:
+  - python
+  - jupyterlab

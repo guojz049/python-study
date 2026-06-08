@@ -1,0 +1,10 @@
+# IDE
+.vscode/
+
+# Conda environment
+.conda/
+
+# Python
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints/
